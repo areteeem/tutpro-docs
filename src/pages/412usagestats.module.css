@@ -1,0 +1,80 @@
+.page {
+  width: min(100% - 2rem, 1120px);
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 .65rem;
+  color: var(--ifm-color-primary);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -.05em;
+}
+
+.description {
+  margin: .75rem 0 1rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.download {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding: .65rem 1rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.download:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+  text-decoration: none;
+}
+
+.viewer {
+  overflow: hidden;
+  min-height: 70vh;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 1rem;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.pdf {
+  display: block;
+  width: 100%;
+  height: max(70vh, 680px);
+  border: 0;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .page {
+    width: min(100% - 1.25rem, 1120px);
+    padding: 1.5rem 0 2.5rem;
+  }
+
+  .viewer {
+    min-height: 72vh;
+    border-radius: .75rem;
+  }
+
+  .pdf {
+    height: 72vh;
+    min-height: 520px;
+  }
+}
